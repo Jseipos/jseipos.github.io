@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unsorted Life</title>
+<script>
+(function(){
+  var p = location.pathname;
+  var lower = p.toLowerCase();
+  if (lower.indexOf("/unsortedlife") === 0 && p !== lower) {
+    location.replace(lower + location.search + location.hash);
+  } else {
+    location.replace("https://jseipos.github.io/unsortedlife/");
+  }
+})();
+</script>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fbf4ee;color:#3a2e2a;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;text-align:center}a{color:#c76c84}</style>
+</head>
+<body>
+<p>The Unsorted Life. Taking you to <a href="https://jseipos.github.io/unsortedlife/">what I actually use</a>.</p>
+</body>
+</html>
